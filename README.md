@@ -27,7 +27,7 @@ This Android app displays daily motivational quotes and jokes in a clean, user-f
 ## Data Sources
 
 The app includes a collection of:
-- 10 motivational quotes from famous figures
-- 10 jokes for entertainment
+- 50 motivational quotes from famous figures
+- 50 jokes for entertainment
 
 New content is randomly selected each day from these collections.
